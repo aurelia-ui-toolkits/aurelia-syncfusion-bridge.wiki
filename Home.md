@@ -1,5 +1,3 @@
-##Welcome to the aurelia-syncfusion-bridge wiki!
-
 ## Index:
 
 #### 1. [Project organization](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/wiki/project-organization)
