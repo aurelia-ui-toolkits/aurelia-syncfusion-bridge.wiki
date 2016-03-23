@@ -2,4 +2,5 @@ Welcome to the aurelia-syncfusion-bridge wiki!
 
 Index:
 
-[Bridge developers notes](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/wiki/bridge-developers-notes)
+#### [Bridge developers tutorials]()
+#### [Bridge developers notes](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/wiki/bridge-developers-notes)
