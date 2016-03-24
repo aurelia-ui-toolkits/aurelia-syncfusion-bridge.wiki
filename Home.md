@@ -1,7 +1,7 @@
 ## Index:
 
 #### 1. [Project organization](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/wiki/project-organization)
-_more details to follow here_
+_We are using three collaborative tools in the process of project development and management. This page provides more details on these tools_
 
 #### 2. [Bridge developers tutorials](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/wiki/bridge-developers-tutorials)
 _This section is a collection of brief tutorials designed to help the developers of Aurelia-UI-Toolkits **`bridge`** developers:_
