@@ -1,1 +1,7 @@
-a
+We are using three collaborative tools in the process of project development and management:
+
+#### 1. GitHub Git in the context of the [project repository](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge) itself
+
+#### 2. [Github wiki](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/wiki) in the context of creating document of persistent values in planning, design, implementation phase
+
+#### 3. [Gitter chat-room](https://gitter.im/aurelia-ui-toolkits/aurelia-syncfusion-bridge) to do "out of band" signaling needed to synchronize activities between 1 and 2 above
