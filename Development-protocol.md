@@ -147,4 +147,4 @@ from the main (upstream) repository:
 
 ## <a name="rules"></a> Componentization Rules
 
-See [Widget Development Guidelines](https://github.com/aurelia-ui-toolkits/aurelia-kendoui-plugin/wiki/Widget-Development-Guidelines)
+See [Widget Development Guidelines](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/wiki/Widget-development-guidelines)
