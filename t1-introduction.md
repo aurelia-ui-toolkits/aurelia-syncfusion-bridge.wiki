@@ -1,3 +1,7 @@
+___Note: this document is a copy of the matching KendoUI Aurelia document. It needs to be updated to describe related Syncfusion EJ document___
+
+***
+
 In this set of tutorials we are focusing on the Aurelia plugin components of this application (explained with more details in the **[About this application - Introduction page](#/help/docs/about_this_application/1._introduction)**). Starting with the standard **[Aurelia Skeleton plugin](https://github.com/aurelia/skeleton-plugin)** project, we will follow the same "story" that starts in the **[Application developers tutorials](#/help/docs/app_developers_tutorials/1._introduction)** from a ***different prospective*** - a viewpoint of the Aurelia plugin developer.
 <br><br>
 
