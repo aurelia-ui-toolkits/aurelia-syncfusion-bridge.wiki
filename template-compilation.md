@@ -1,3 +1,7 @@
+___Note: this document is a copy of the matching KendoUI Aurelia document. It needs to be updated to describe related Syncfusion EJ document___
+
+***
+
 #### Introduction
 Many Kendo controls allow developers to use templates. Take the Autocomplete control as an example:
 
