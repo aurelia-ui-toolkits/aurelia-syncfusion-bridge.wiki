@@ -1,3 +1,7 @@
+___Note: this document is a copy of the matching KendoUI Aurelia document. It needs to be updated to describe related Syncfusion EJ document___
+
+***
+
 #### How is the KendoUI Grid component being used?
 <br>
 Before we can explain how it works, we must first look at how it is used.
