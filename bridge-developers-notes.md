@@ -1,3 +1,6 @@
+___Note: all following documents are copies of the matching KendoUI Aurelia components. They need to be updated to describe related Syncfusion EJ components___
+
+***
 
 ### Introduction
 
