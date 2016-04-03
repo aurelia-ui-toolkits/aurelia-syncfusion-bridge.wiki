@@ -1,5 +1,5 @@
 ## Executive summary
-(copied from [aurelia-syncfusion-plugin demo site](https://github.com/aurelia-ui-toolkits/demo-syncfusion/blob/master/README.md#aurelia-syncfusion-plugin-demo-site))
+(copied from [aurelia-syncfusion-plugin demo site](https://github.com/aurelia-ui-toolkits/demo-syncfusion/blob/master/README.md#aurelia-syncfusion-bridge-demo-site))
 
 #### How to run
 1. `npm install`
