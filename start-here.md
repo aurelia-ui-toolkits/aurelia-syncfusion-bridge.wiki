@@ -1,5 +1,14 @@
 This page should be always considered as the first source of information - regardless of what stage of this project we are in. Here we should place all pieces of data, preferably with links to all other media (Gitter chat, GitHub repository, this project's [wiki](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/wiki) etc. The most current information (with required date-time-stamp in the header) will be added to the top of this page, making it behave as a stack.
 ***
+
+### April 12, 9016
+As some initial `ej-widgets` are wrapped up to be exposed as **[Aurelia components](http://aurelia.io/docs.html#/aurelia/framework/1.0.0-beta.1.1.4/doc/article/creating-components)** it makes sense to create the strategy for the order of `ej-widgets` wrapping (adding them to the bridge). I would suggest to create all those that are used in the **[Syncfusion bridge catalog application](https://github.com/aurelia-ui-toolkits/demo-syncfusion)** as parts of its user interface (areas indicated below)
+
+![image](https://cloud.githubusercontent.com/assets/2712405/14463017/79713d58-0097-11e6-8b14-560a8ee51cb0.png)
+
+@bharath - please enumerate all these Syncfusion widgets, create the tasks to add them to the bridge and check with me if you are not sure about the order of their implementation (Hint: the menubar that you are currently using is `bootstrap` menubar and it is a great candidate to get done first
+
+***
 #### April 9, 2016
 Restatement of the some most important rules
 
