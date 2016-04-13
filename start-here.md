@@ -1,7 +1,17 @@
 This page should be always considered as the first source of information - regardless of what stage of this project we are in. Here we should place all pieces of data, preferably with links to all other media (Gitter chat, GitHub repository, this project's [wiki](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/wiki) etc. The most current information (with required date-time-stamp in the header) will be added to the top of this page, making it behave as a stack.
 ***
+### April 13, 2016
 
-### April 12, 9016
+Please be aware that the complete implementation of 
+
+1. **[Installation](http://aurelia-ui-toolkits.github.io/demo-kendo/#/installation)**
+2. **[Catalog index](http://aurelia-ui-toolkits.github.io/demo-kendo/#/project-status)**
+3. **[Theme]()**
+4. **[Help](http://aurelia-ui-toolkits.github.io/demo-kendo/#/help)**
+
+is included in the definition of this project. I would suggest to review these 4 pages (including their "children" and create **[development tasks](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/issues)**) for each of them, as soon you find the time for this. It will give you a better assessment of the amount of work left, which might be of interest to Stephen Jebaraj and myself 
+***
+### April 12, 2016
 As some initial `ej-widgets` are wrapped up to be exposed as **[Aurelia components](http://aurelia.io/docs.html#/aurelia/framework/1.0.0-beta.1.1.4/doc/article/creating-components)** it makes sense to create the strategy for the order of `ej-widgets` wrapping (adding them to the bridge). I would suggest to create all those that are used in the **[Syncfusion bridge catalog application](https://github.com/aurelia-ui-toolkits/demo-syncfusion)** as parts of its user interface (areas indicated below)
 
 ![image](https://cloud.githubusercontent.com/assets/2712405/14463017/79713d58-0097-11e6-8b14-560a8ee51cb0.png)
