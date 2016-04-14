@@ -1,4 +1,10 @@
 This page should be always considered as the first source of information - regardless of what stage of this project we are in. Here we should place all pieces of data, preferably with links to all other media (Gitter chat, GitHub repository, this project's [wiki](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/wiki) etc. The most current information (with required date-time-stamp in the header) will be added to the top of this page, making it behave as a stack.
+
+***
+
+### April 14, 2016
+
+Please check my **[today's comments](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/issues/9#issuecomment-210180679)**
 ***
 ### April 13, 2016
 #### Very important
