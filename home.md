@@ -1,6 +1,6 @@
 ## Index:
 
-#### 1. [Start here](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/wiki/start-here)
+#### 1. [Daily log](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/wiki/start-here)
 _At least in the initial stages of this project, when not all documents are final, when not all practices in development are fully tested and approved, when not all team members have learned to communicate asynchronously, always click on the [Start here](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/wiki/start-here) link to find out about the current state of this project_
 
 #### 2. [Project organization](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/wiki/project-organization)
