@@ -2,7 +2,7 @@ ___Note: this document is a copy of the matching KendoUI Aurelia document. It ne
 
 ***
 
-This guide walks you through the implementation of a simple Kendo UI control. Check the document **[How to build and use aurelia kendoui plugin](https://github.com/aurelia-ui-toolkits/aurelia-kendoui-bridge/wiki/How-to-build-and-use-aurelia-kendoui-bridge)** for more information on how the **[plugin itself](https://github.com/aurelia-ui-toolkits/aurelia-kendoui-plugin)** is constructed and organized
+This guide walks you through the implementation of a simple Kendo UI control. Check the document **[How to build and use aurelia kendoui plugin](https://github.com/aurelia-ui-toolkits/aurelia-syncfusion-bridge/wiki/How-to-build-and-use-aurelia-kendoui-plugin)** for more information on how the **[plugin itself](https://github.com/aurelia-ui-toolkits/aurelia-kendoui-plugin)** is constructed and organized
 
 **Note**: Use **http://aurelia-ui-toolkits.github.io/demo-kendo** In order to get the direct view of the `sample/src` based "Plugin embedded" application.
 
