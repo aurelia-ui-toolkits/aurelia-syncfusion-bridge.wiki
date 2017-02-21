@@ -219,21 +219,23 @@ export function configure(aurelia) {
 }
   ```
 
-* `jquery-validation` and `jquery-validate-unobtrusive` missing.?
+### `jquery-validation` and `jquery-validate-unobtrusive` missing.?
   * Install jQuery validation unobtrusive by executing the following command.
+
      ```bash
      npm install jquery-validation-unobtrusive --save 
      ```
   * Also, add the following lines to the `build.bundles.dependencies` in **aurelia.json** file.
+
      ```json
      "dependencies": [
-         “jquery”,
+         "jquery",
          "jquery-validation",
          "jquery-validation-unobtrusive",
       ]
     ```
 
-* `ej.theme.min.css` file is missing.?
+### `ej.theme.min.css` file is missing.?
   * Open node_modules\syncfusion-javascript\Content\ej\web\bootstrap-theme\ej.web.all.min.css file and replace the old one with following line.
 
      ```css
