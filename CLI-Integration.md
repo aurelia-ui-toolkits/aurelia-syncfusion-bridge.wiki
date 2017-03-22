@@ -28,9 +28,8 @@
 
 * Open **aurelia_project/aurelia.json** file and add the following lines to the **build.bundles.dependencies** to seamlessly work with Aurelia and Syncfusion JavaScript components.
 
-  ```json
-  
-"dependencies": [
+  ```json  
+  "dependencies": [
          "jquery",
           {
             "name": "aurelia-templating-resources",
@@ -63,8 +62,8 @@
             "path": "../node_modules/jsrender/",
             "main": "jsrender"  
           }
-]
-```
+     ]  
+  ```
 
 * Also, change the stub property to be false in **aurelia.json** file
 
@@ -147,8 +146,8 @@ The below steps describe to create Syncfusion Aurelia Grid component.
 * In **app.js** file, add the following code snippet to your view model.
 
   ```javascript  
-export class App {
-  constructor() {
+   export class App {
+    constructor() {
     this.gridData = [{
       OrderID: 10248, CustomerID: 'VINET', EmployeeID: 5,
       OrderDate: new Date(8364186e5), Freight: 32.38
@@ -169,12 +168,12 @@ export class App {
       OrderID: 10252, CustomerID: 'SUPRD', EmployeeID: 4,
       OrderDate: new Date(8368506e5), Freight: 51.3
     }];
-  }
+    }
 
-  recordClick(e) {
-    //handle event here
-  }
-}
+     recordClick(e) {
+       //handle event here
+     } 
+   }
   ```
 
 ## Run the application
@@ -194,29 +193,29 @@ export class App {
 * Register the aurelia-syncfusion-bridge plugin with Aurelia in your `main.js` file.
 
   ```javascript
-  import environment from './environment';
+     import environment from './environment';
 
-Promise.config({
-  warnings: {
-    wForgottenReturn: false
-  }
-});
-export function configure(aurelia) {
-  aurelia.use
-    .standardConfiguration()
-    .feature('resources')
-    .plugin('aurelia-syncfusion-bridge', (syncfusion) => syncfusion.useAll());
+     Promise.config({
+      warnings: {
+      wForgottenReturn: false
+     }
+   });
+   export function configure(aurelia) {
+    aurelia.use
+     .standardConfiguration()
+     .feature('resources')
+     .plugin('aurelia-syncfusion-bridge', (syncfusion) => syncfusion.useAll());
 
-  if (environment.debug) {
-    aurelia.use.developmentLogging();
-  }
+     if (environment.debug) {
+       aurelia.use.developmentLogging();
+     }
 
-  if (environment.testing) {
-    aurelia.use.plugin('aurelia-testing');
-  }
+    if (environment.testing) {
+      aurelia.use.plugin('aurelia-testing');
+    }
 
-  aurelia.start().then(() => aurelia.setRoot());
-}
+   aurelia.start().then(() => aurelia.setRoot());   
+    }
   ```
 
 ### `jquery-validation` and `jquery-validate-unobtrusive` missing.?
