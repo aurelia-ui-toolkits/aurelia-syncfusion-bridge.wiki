@@ -133,15 +133,8 @@ The below steps describe to create Syncfusion Aurelia Grid component.
      <ej-column e-field="OrderDate" e-header-text="Order Date" e-format="{0:MM/dd/yyyy}" e-text-align="right"></ej-column>
    </ej-grid>
   </div>
-</template>
+  </template>
   ```
-
-**Note**: Open node_modules\syncfusion-javascript\Content\ej\web\bootstrap-theme\ **ej.web.all.min.css** file and replace the old one with following line.
-
-  ```css
-  @import url("../ej.widgets.core.bootstrap.min.css");
-  @import url("./ej.theme.min.css");
- ```
 
 * In **app.js** file, add the following code snippet to your view model.
 
@@ -233,11 +226,3 @@ The below steps describe to create Syncfusion Aurelia Grid component.
          "jquery-validation-unobtrusive",
       ]
     ```
-
-### `ej.theme.min.css` file is missing.?
-  * Open node_modules\syncfusion-javascript\Content\ej\web\bootstrap-theme\ej.web.all.min.css file and replace the old one with following line.
-
-     ```css
-     @import url("../ej.widgets.core.bootstrap.min.css");
-     @import url("./ej.theme.min.css");
-     ```
