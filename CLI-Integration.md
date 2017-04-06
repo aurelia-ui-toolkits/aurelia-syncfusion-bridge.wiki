@@ -26,45 +26,54 @@
   npm install aurelia-syncfusion-bridge --save
   ```
 
-* Open **aurelia_project/aurelia.json** file and add the following lines to the **build.bundles.dependencies** to seamlessly work with Aurelia and Syncfusion JavaScript components.
+* Open **aurelia_project/aurelia.json** file and add the below dependencies to the **build.bundles.dependencies** to seamlessly work with Aurelia and Syncfusion JavaScript components.
+
+  * **aurelia-syncfusion-bridge**
+  * **syncfusion-javascript**
+     * _jquery_
+     * _jquery-validation_
+     * _jsrender_
 
   ```json  
   "dependencies": [
          "jquery",
-          {
-            "name": "aurelia-templating-resources",
-            "path": "../node_modules/aurelia-templating-resources/dist/amd",
-            "main": "aurelia-templating-resources"
-          },
-          {
-            "name": "aurelia-templating-router",
-            "path": "../node_modules/aurelia-templating-router/dist/amd",
-            "main": "aurelia-templating-router"
-          },
-          {
-            "name": "aurelia-testing",
-            "path": "../node_modules/aurelia-testing/dist/amd",
-            "main": "aurelia-testing",
-            "env": "dev"
-          },
+         "jquery-validation",          
           {
             "name": "aurelia-syncfusion-bridge",
             "path": "../node_modules/aurelia-syncfusion-bridge/dist/amd",
-            "main": "index"
+            "main": "index",
+            "resources": [
+              "**/*.js"
+            ]
           },
           {
             "name": "syncfusion-javascript",
             "path": "../node_modules/syncfusion-javascript/",
-            "main": false
+            "main": false,
+            "resources": [
+              "Content/ej/web/ej.widgets.core.bootstrap.min.css",
+              "Content/ej/web/bootstrap-theme/ej.theme.min.css"
+            ]
           },
           {
             "name": "jsrender",
             "path": "../node_modules/jsrender/",
-            "main": "jsrender"  
+            "main": "jsrender"
           }
      ]  
   ```
 
+* We need to copy the **fonts/images** to the location where(_common-images_) **Syncfusion** themes expects them, which can be done using **copyFiles** in _**aurelia.json**_:
+
+ ```json
+    "options": {
+      "minify": "stage & prod",
+      "sourcemaps": "dev & stage"
+    },
+    "copyFiles": {
+      "node_modules/syncfusion-javascript/Content/ej/web/common-images/**/*": "common-images"
+    },
+ ```
 * Also, change the stub property to be false in **aurelia.json** file
 
  ```json
@@ -99,7 +108,7 @@ export function configure(aurelia) {
   aurelia.use
     .standardConfiguration()
     .feature('resources')
-    .plugin('aurelia-syncfusion-bridge', (syncfusion) => syncfusion.ejGrid().ejTemplate());
+    .plugin('aurelia-syncfusion-bridge', (syncfusion) => syncfusion.useAll());
 
   if (environment.debug) {
     aurelia.use.developmentLogging();
@@ -121,8 +130,8 @@ The below steps describe to create Syncfusion Aurelia Grid component.
 
   ```html
   <template>
-  <require from="../node_modules/syncfusion-javascript/Content/ej/web/bootstrap-theme/ej.web.all.min.css"></require>
-  <require from="../node_modules/syncfusion-javascript/Content/ej/web/responsive-css/ej.responsive.css"></require>
+  <require from="syncfusion-javascript/Content/ej/web/ej.widgets.core.bootstrap.min.css"></require>
+  <require from="syncfusion-javascript/Content/ej/web/bootstrap-theme/ej.theme.min.css"></require>
   <div>
     <ej-grid e-data-source.two-way="gridData" e-allow-paging=true e-allow-sorting=true 
             e-on-record-click.delegate="recordClick($event.detail)">
@@ -179,50 +188,15 @@ The below steps describe to create Syncfusion Aurelia Grid component.
 
 * Browse to [http://localhost:9000](http://localhost:9000) to see the application. You can make changes in the code found under src folder and the browser should auto-refresh itself while you save files.
 
-## FAQ
+## Build in production
 
-### How to import all the Essential JavaScript Aurelia components.?
+* Run the below command to build the Aurelia application in production mode.
 
-* Register the aurelia-syncfusion-bridge plugin with Aurelia in your `main.js` file.
-
-  ```javascript
-     import environment from './environment';
-
-     Promise.config({
-      warnings: {
-      wForgottenReturn: false
-     }
-   });
-   export function configure(aurelia) {
-    aurelia.use
-     .standardConfiguration()
-     .feature('resources')
-     .plugin('aurelia-syncfusion-bridge', (syncfusion) => syncfusion.useAll());
-
-     if (environment.debug) {
-       aurelia.use.developmentLogging();
-     }
-
-    if (environment.testing) {
-      aurelia.use.plugin('aurelia-testing');
-    }
-
-   aurelia.start().then(() => aurelia.setRoot());   
-    }
-  ```
-
-### `jquery-validation` and `jquery-validate-unobtrusive` missing.?
-  * Install jQuery validation unobtrusive by executing the following command.
-
-     ```bash
-     npm install jquery-validation-unobtrusive --save 
-     ```
-  * Also, add the following lines to the `build.bundles.dependencies` in **aurelia.json** file.
-
-     ```json
-     "dependencies": [
-         "jquery",
-         "jquery-validation",
-         "jquery-validation-unobtrusive",
-      ]
-    ```
+```bash
+au run --env prod
+```
+* Copy/Move the below folder/files to production environment.
+   * scripts folder
+   * index.html
+   * favicon.ico
+   * Assets files mentioned in aurelia.json **copyFiles** array. Here we mentioned the `common-images` which is used for **Syncfusion** themes.
