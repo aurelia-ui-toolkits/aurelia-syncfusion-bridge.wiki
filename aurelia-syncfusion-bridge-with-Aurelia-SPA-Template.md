@@ -82,7 +82,7 @@ declare const IS_DEV_BUILD: boolean; // The value is supplied by Webpack during 
 
 export function configure(aurelia: Aurelia) {
     aurelia.use.standardConfiguration()
-     .plugin('aurelia-syncfusion-bridge', (syncfusion) => syncfusion.useAll());
+     .plugin('aurelia-syncfusion-bridge', (syncfusion) => syncfusion.ejGrid());
 
     if (IS_DEV_BUILD) {
         aurelia.use.developmentLogging();
@@ -92,6 +92,7 @@ export function configure(aurelia: Aurelia) {
 }
 
 ```
+**Note:** We used `ejGrid` component to getting started with SPA templates, if you wish to render some other component, you have to do the necessary changes in `package.json` and `boot.ts`.
 
 * We can render Syncfusion Aurelia components inside `ClientApp/app/components/` folder.
 
