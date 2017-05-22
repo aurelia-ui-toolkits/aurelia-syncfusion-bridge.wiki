@@ -35,33 +35,20 @@ entry: {
     ]
 
 ```
-* In webpack.config.js, add jpg,cur,gif file support to module.loader
+* In `webpack.config.js`, add `jpg,cur,gif` file support to module.loader
 ```javascript
 module: {
         loaders: [
-            { test: /\.ts$/, include: /ClientApp/, loader: 'ts-loader', query: { silent: true } },
-            { test: /\.html$/, loader: 'html-loader' },
-            { test: /\.css$/, loaders: [ 'style-loader', 'css-loader' ] },
-//Add support for jpg,cur,gif file
-            { test: /\.(png|woff|woff2|eot|ttf|jpg|gif|cur|svg)$/, loader: 'url-loader?limit=100000' },
-            { test: /\.json$/, loader: 'json-loader' }
+                { test: /\.ts$/i, include: /ClientApp/, use: 'ts-loader?silent=true' },
+                { test: /\.html$/i, use: 'html-loader' },
+                { test: /\.css$/i, use: isDevBuild ? 'css-loader' : 'css-loader?minimize' },
+                //Add support for jpg,cur,gif file
+                { test: /\.(png|jpg|jpeg|gif|cur|svg)$/, use: 'url-loader?limit=25000' },
+                { test: /\.woff2(\?v=[0-9]\.[0-9]\.[0-9])?$/, loader: 'url-loader', query: { limit: 10000, mimetype: 'application/font-woff2' } },
+                { test: /\.woff(\?v=[0-9]\.[0-9]\.[0-9])?$/, loader: 'url-loader', query: { limit: 10000, mimetype: 'application/font-woff' } },
+                { test: /\.(ttf|eot|svg|otf)(\?v=[0-9]\.[0-9]\.[0-9])?$/, loader: 'file-loader' }
         ]
     }
-
-```
-
-* In package.json, we need to add the path for Syncfusion Aurelia components in aurelia.build.resources to load the aurelia-syncfusion-bridge component source into webpack. For example, to render ejGrid component, we need to add the following path.
-
-```json
-"aurelia": {
-    "build": {
-      "includeDependencies": "aurelia-*",
-      "resources": [
-        "aurelia-syncfusion-bridge/grid/grid",
-        "aurelia-syncfusion-bridge/grid/column"
-      ]
-    }
-  } 
 
 ```
 
@@ -82,7 +69,7 @@ declare const IS_DEV_BUILD: boolean; // The value is supplied by Webpack during 
 
 export function configure(aurelia: Aurelia) {
     aurelia.use.standardConfiguration()
-     .plugin('aurelia-syncfusion-bridge', (syncfusion) => syncfusion.ejGrid());
+     .plugin(PLATFORM.moduleName('aurelia-syncfusion-bridge'), (syncfusion) => syncfusion.ejGrid());
 
     if (IS_DEV_BUILD) {
         aurelia.use.developmentLogging();
@@ -94,6 +81,11 @@ export function configure(aurelia: Aurelia) {
 ```
 **Note:** We used `ejGrid` component to getting started with SPA templates, if you wish to render some other component, you have to do the necessary changes in `package.json` and `boot.ts`.
 
+* Import `Syncfusion themes` in `ClientApp/app/components/app/app.html` file as like the below code snippet.
+
+```html
+<require from="syncfusion-javascript/Content/ej/web/bootstrap-theme/ej.web.all.min.css">
+```
 * We can render Syncfusion Aurelia components inside `ClientApp/app/components/` folder.
 
 # Run the application
